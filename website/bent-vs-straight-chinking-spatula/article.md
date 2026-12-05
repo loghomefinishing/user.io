@@ -68,6 +68,8 @@ Besides, if Albion wanted to sell me a boomerang, I'm sure they'd put one in the
 
 Straight spatula or bent spatula? Let's hear the arguments.
 
+**[Join the discussion on Facebook](https://www.facebook.com/122152650693193869/posts/122152650183193869)**
+
 — Log Home Finishing LLC | Colorado
 
 Have chinking on your log home that needs repair or replacement? Call or text **(970) 368-2308**.
