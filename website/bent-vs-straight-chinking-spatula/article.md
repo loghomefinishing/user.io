@@ -68,7 +68,7 @@ Besides, if Albion wanted to sell me a boomerang, I'm sure they'd put one in the
 
 Straight spatula or bent spatula? Let's hear the arguments.
 
-**[Join the discussion on Facebook](https://www.facebook.com/122152650693193869/posts/122152650183193869)**
+**[Join the discussion on Facebook](https://www.facebook.com/61585816087021/posts/122152650183193869/)**
 
 — Log Home Finishing LLC | Colorado
 
