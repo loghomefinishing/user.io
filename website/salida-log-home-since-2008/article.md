@@ -19,7 +19,7 @@ I'm Thomas Elliott, owner of Log Home Finishing LLC. In this post I'll cover wha
 
 [VIDEO: YouTube T2pJlTHuCl8]
 
-The video is also on our [YouTube channel](https://www.youtube.com/@LogHomeFinishingLLC). If you'd rather watch on your phone, there's a vertical cut on [Instagram](https://www.instagram.com/loghomefinishing/) and [Facebook](https://www.facebook.com/profile.php?id=61585816087021).
+You can also [watch the video on YouTube](https://www.youtube.com/watch?v=T2pJlTHuCl8), where our [YouTube channel](https://www.youtube.com/@LogHomeFinishingLLC) has more log home projects. If you'd rather watch on your phone, there's a vertical cut as a [YouTube Short](https://youtube.com/shorts/ucB3GLmJRl0), an [Instagram Reel](https://www.instagram.com/reel/Dg4Y0Ltod2b/) and a [Facebook Reel](https://www.facebook.com/reel/2766494910415438/).
 
 ## 2008: the original stain and chinking
 
@@ -37,7 +37,7 @@ It has worked very well. The color has stayed rich, the logs still have their sh
 
 [IMAGE: salida-log-wall-sashco-transformation-log-and-timber.jpg | Caption: Sashco Transformation Log & Timber on the log walls. | Alt: Close-up of a round-log wall with saddle-notch corners finished in Sashco Transformation Log & Timber stain on a Salida, Colorado log home]
 
-You can see more of our projects on our [Houzz page](https://www.houzz.com/pro/loghomefinishing), and we pin our favorite log homes on [Pinterest](https://www.pinterest.com/loghomefinish/).
+You can browse all seven photos in the [Salida project on Houzz](https://www.houzz.com/hznb/projects/salida-colorado-log-home-stained-in-2008-maintained-ever-since-pj-vj~8005828) and see more of our work on our [Houzz page](https://www.houzz.com/pro/loghomefinishing). We also [pinned this home](https://www.pinterest.com/pin/160088961751121948/) alongside our favorite log homes on [Pinterest](https://www.pinterest.com/loghomefinish/).
 
 ## The routine: a maintenance coat about every four years
 
@@ -67,7 +67,9 @@ Eighteen years after we first stained it, this is what the home looks like: rich
 
 [IMAGE: salida-garage-stairs-log-railing-board-and-batten.jpg | Caption: The garage, stairs and log railings get the same finish as the house. | Alt: Board-and-batten garage with exterior stairs and a log railing on a Salida, Colorado log home property]
 
-For more projects, short videos and job-site updates, follow Log Home Finishing on [X](https://x.com/loghomefinishin) and [LinkedIn](https://www.linkedin.com/in/loghomefinishing/), or read what our customers say on [Google](https://maps.google.com/?cid=5224127943675027942). You'll also find Log Home Finishing on Nextdoor.
+We shared this project in a [Facebook post](https://www.facebook.com/61585816087021/posts/122153535933193869), on [X](https://x.com/LogHomeFinishin/status/2132027560464662700), on [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7537792971971379200/) and in a [Google Business Profile update](https://local.google.com/place?id=5224127943675027942&use=posts&lpsid=CAIQACoeChxtc3BfaDpJVklLcmVEMXBLM0N5Rl9tVGNDLTVB).
+
+For more projects, short videos and job-site updates, follow Log Home Finishing on [Instagram](https://www.instagram.com/loghomefinishing/), [Facebook](https://www.facebook.com/profile.php?id=61585816087021), [X](https://x.com/loghomefinishin) and [LinkedIn](https://www.linkedin.com/in/loghomefinishing/), or read what our customers say on [Google](https://maps.google.com/?cid=5224127943675027942). You'll also find Log Home Finishing on Nextdoor.
 
 ## Is your log home due for a maintenance coat?
 
